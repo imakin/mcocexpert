@@ -3,47 +3,81 @@
 
 ## Always Active / Passive
 
-* **Cleanse Passive**: All Attacks -> gain non-stacking Cleanse Passive for 2 seconds. Inflicted Debuff is immediately Purified and Cleanse removed.
-* **Cleanse (Defender)**: If Purifying a Stun Debuff -> Cleanse goes on 8 second cooldown.
+* **Cleanse**: All Attacks -> gain a non-stacking Cleanse Passive (2s). (Defender CD: 8s if Purifying Stun).
+* **Bleed/Cruelty**: Critical Hits -> inflict Bleed (3297.45 over 7s). If fails due to Immunity vs Science -> gain +793.9 Cruelty Passive (7s).
 
-## Core Mechanic (The Huntress)
+## The Hunt
 
-* **Huntress Charge**: Max 10. Gain 1 when attacking Stunned/Ensnared Opponent. Gain 3 whenever Purifying Debuff or Opponent Evades/Misses. Lose 2 whenever Opponent gains Prowess.
-* **Attacker Charge Cap**: Charge gain from Purify/Evade/Miss only triggers while @5 or fewer Charges.
-* **Charge CD**: After gaining any Charges, no more can be gained for 1.25 second(s).
-* **The Hunt**: @10 Charges -> Hunt Opponent for 9 seconds. Huntress Charges cannot be gained while active.
-* **Hunt Effects**: Stun Immune / Precision (+8400 Critical Rating) / Opponent cannot Dexterity, Evade, or Miss.
-* **Hunt Pausing**: Purifying Debuff or Opponent failing Miss/Evade -> Pause Hunt and Furies for 2 seconds. Inflicting Bleed -> Pause all Bleeds on Opponent for 0.50 seconds.
+* **Huntress Charges**: Max: 20. Gain 1 when attacking Stunned/Ensnared or intercepting (CD: 1.25s). Gain 2 when Purifying Debuff or Opponent Evades/Misses (CD: 1.25s). Lose 2 when Opponent gains Prowess.
+* **State (The Hunt)**: duration: 9s (+3s Sig). Trigger @20 charges / @10+ charges on Special / @10+ charges on Evade or Miss.
+* **Effects**: Stun Immune + gain Precision Buff (+750 Crit Rating). Opponent cannot Dexterity, Evade, or cause Miss. Pauses for 2s when Purifying, or when Opponent fails Miss/Evade. Inflicting Bleed pauses all Bleeds for 0.50s.
 
 ## Debuffs Inflicted
 
-* **Bleed**: Critical Hits -> 1584.05 Direct Damage over 7 seconds.
-* **Bleed (Heavy)**: If Hunt active -> each existing Bleed 50% chance to inflict another Bleed (1827.75 damage over 7s). Ends Hunt.
-* **Ensnare**: SP1 -> 11 seconds. -30% Ability Accuracy / cannot Evade.
-* **Stun**: SP3 (Next Hunt) -> Opponent is Stunned for 4.50 seconds.
+* **Bleed**: Critical Hit / Heavy in Hunt -> 3297.45 Direct Damage (7s).
+* **Ensnare**: SP1 -> Ensnare Debuff (11s).
+* **Stun**: Next Hunt after SP3 -> Stun Opponent (4.50s).
 
 ## Buffs Gained
 
-* **Fury**: Activating Special and Hunt within 1 second of each other -> non-stacking Fury (+3899.2 Attack Rating, 9s).
-* **Precision**: During Hunt -> +8400 Critical Rating.
-* **Unstoppable**: Sig -> Spent Counterpunch Charge to gain Unstoppable for 0.75s when Blocking.
+* **Precision**: The Hunt trigger -> +750 Critical Rating (9s).
+* **Fury**: Activate Special + The Hunt within 1s -> +8116.8 Attack Rating (9s).
+* **Unstoppable**: Sig -> spend Counterpunch Charge while blocking -> Unstoppable (0.75s).
+
+## Basic Attacks
+
+* **Light (L)**: gain non-stacking Cleanse Passive (2s).
+* **Medium (M)**: gain non-stacking Cleanse Passive (2s).
+* **Heavy (H)**: If Hunt is active -> each Bleed has 50% chance to inflict another (3297.45 over 7s). Ends the Hunt.
 
 ## Special Attacks
 
 ### SP1: Javelin Violence
 
-* On activation, inflict an Ensnare Debuff for 11 seconds (-30% AA / cannot Evade).
+* Inflict Ensnare (11s). Activate within 1s of Hunt -> gain Fury (+8116.8 Attack, 9s).
 
 ### SP2: The Pointy End
 
-* The Hunt is Paused during this Attack.
+* The Hunt is Paused during this Attack. Activate within 1s of Hunt -> gain Fury (+8116.8 Attack, 9s).
 
 ### SP3: Gorilla’s Favor
 
-* Next Hunt activates Stun (4.50s). Gain 3 permanent Huntress charges (not removed when Hunt triggers, Max 6).
+* Next Hunt Stuns Opponent (4.50s). Gain 3 permanent (non-consumable) Huntress charges (Max: 6). Activate within 1s of Hunt -> gain Fury (+8116.8 Attack, 9s).
 
 ## Signature Ability: Chosen of Ghekre
 
-* **Always Active**: Hunt duration +3 seconds. Whenever gaining Huntress Charge while Hunt active -> instead gains indefinite Counterpunch Charge. Max Charges start @1, +1 per 50 sig levels. Charges lost when Hunt ends.
+* **Always Active**: The Hunt duration +3s.
+* **Attacker/Defender**: Gain Huntress Charge while Hunt active -> gain indefinite Counterpunch Charge (Max starts at 1, +1 per 50 sig levels). Spend charge to gain Unstoppable (0.75s) when Blocking. All lost when Hunt ends.
+
+## Synergies
+
+### Champions of Battleworld (4-Star+)
+
+* **With**: Sorcerer Supreme, Storm (Pyramid X), Silver Centurion
+* **Jabari Panther**: Stun Debuffs +0.7s duration.
+
+### Tribal Warfare (4-Star+)
+
+* **With**: Black Panther, Black Panther (Civil War), Killmonger
+* **Jabari Panther**: Gain additional Cleanse Passive whenever one gained.
+* **Black Panthers**: Critical Hits 80% chance to Bleed (50% Attack over 4s).
+* **Killmonger**: Well-Timed Block -> non-stacking Precision (+700 Crit, 4s).
+
+### Huntress (2-Star+)
+
+* **With**: Tigra, Elsa Bloodstone
+* **Jabari Panther**: Gain Huntress Charge when Intercepting.
+* **Tigra**: Unblockable hits Nullify 1 Buff.
+* **Elsa Bloodstone**: While Reloading -> inflict Disorient (-50% AAR/Block Prof).
+
+### Pyramid X (3-Star+)
+
+* **With**: Apocalypse, Archangel, Storm, Juggernaut
+* **Team**: Gain Precision Buff during Specials for each DoT/Stagger on Opponent (+375 Crit Rate each).
+
+### Temple of Vishanti (3-Star+)
+
+* **With**: Dr. Strange, Doctor Voodoo, Mordo, Scarlet Witch
+* **Team**: +10% Ability Power Rate.
 
 ---

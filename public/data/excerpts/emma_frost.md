@@ -3,30 +3,74 @@
 
 ## Always Active / Passive
 
-* **Diamond Form**: [Starts fight / Opponent 1 Power level ahead] -> [Immune to Stun, Bleed, Poison, Incinerate, Shock, Frostbite, Coldsnap, Fatigue, Concussion, Exhaustion. +1840.91 Armor/Physical Resistance, +397.06 Block Prof, +2250 Critical Resistance]
-* **Telepath Form**: [Emma 1 Power level ahead / Forced by Armor Break] -> [Ignore Evade. +250 Crit Rate / +45.92 Crit Damage Rating per Prowess]
-* **Special Attacks State**: [Activation] -> [Switches to Telepath form for duration. Hits are Psychic projectiles (cannot be dodged by Daredevil, Hood, Ghost). Deals True Damage]
+* **Forms**: Diamond Form (Start fight/Opponent 1+ Power Level ahead). Telepath Form (Emma 1+ Power Level ahead / during Specials / suffering Armor Break).
+* **Diamond Form**: Immune to Stun, Bleed, Poison, Incinerate, Shock, Frostbite, Coldsnap, Fatigue, Concussion, and Exhaustion. 10% chance Block reduces damage to 0. Stats: +1840.91 Armor, +397.06 Block Proficiency, +1840.91 Physical Resistance, +2250 Critical Resistance, Opponents -204.55 Critical Damage.
+* **Telepath Form**: All attacks ignore Evade. Stats: +397.06 Critical Rate per active Prowess, +45.92 Critical Damage Rating per active Prowess.
+* **Psychic Specials**: Specials deal True Damage (ignore Armor).
 
 ## Prowess
 
-* **Diamond Form Prowess**: [Indefinite] -> [+10% SP Damage each] (Max 5)
-* **Telepath Form Prowess**: [7 seconds] -> [+10% SP Damage each] (Max 10)
-* **Transitions**: [Diamond Form: Well-timed Blocks] -> [Gain Prowess Passive]; [Telepath Form: Critical hits] -> [Gain Prowess Buff + refresh existing]; [Swapping Diamond to Telepath] -> [Replaces indefinite Prowess with temporary Prowess]; [Swapping Telepath to Diamond] -> [Replaces temporary Prowess with indefinite Prowess]
+* **Diamond Form**: Well-timed Blocks -> 1 Prowess Passive. Triggering Immunity (Bleed, Incinerate, Shock) -> 2 Prowess Passives. Changing to Diamond -> replaces temporary Prowess with indefinite ones (+10% Special Damage, Cap: 10).
+* **Telepath Form**: Critical hits -> 1 Prowess Buff + refresh existing. Changing to Telepath -> replaces indefinite with temporary (12s, +10% Special Damage, Cap: 15).
+* **Transitions**: Finish Special -> all Prowess removed.
 
 ## Debuffs Inflicted
 
-* **Power Sting**: [SP1: 100% chance] -> [Opponent takes 3742.2 Direct Damage on SP activation] (8s)
-* **Concussion**: [SP2: 100% chance] -> [-50% Ability Accuracy] (8s)
-* **Power Gain Reduction**: [SP3: 100% chance] -> [-75% Power Gain from all sources] (8s)
-* **Taunt**: [Telepath Heavy: 60% chance] -> [-40% Attack, +70% SP activation chance] (5s)
+* **Taunt**: H (Telepath) -> 100% chance Taunt (5s). -40% Attack / 70% higher Special chance. Removed if switching to Diamond.
+* **Power Sting**: SP1 -> 100% chance Power Sting (8s). Opponent takes 4565.7 Direct Damage on Special activation.
+* **Concussion**: SP2 -> 100% chance Concussion (8s). -50% Ability Accuracy.
+* **Power Gain Reduction**: SP3 -> 100% chance reduce Power Gain from all sources by 75% (8s).
 
 ## Basic Attacks
 
-* **Heavy (H)**: [Diamond Form] -> [Generate 50% additional Power / Opponent generates 80% less Power]; [Telepath Form] -> [60% chance to Taunt for 5 seconds]
+* **Light (L)**: No special effect.
+* **Medium (M)**: No special effect.
+* **Heavy (H)**: Diamond: Generate 50% additional Power / Opponent generates 80% less Power. Telepath: 100% chance to Taunt (5s).
+
+## Special Attacks
+
+### SP1: Mental Assault
+
+* 100% chance to inflict Power Sting (8s, 4565.7 damage). Emma switches to Telepath for duration.
+
+### SP2: Brainstorm
+
+* 100% chance to inflict Concussion (8s, -50% AAR). Emma switches to Telepath for duration.
+
+### SP3: Dominate the Mind
+
+* 100% chance to reduce Opponent Power Gain by 75% (8s). Emma switches to Telepath for duration.
 
 ## Signature Ability: White Queen
 
-* **Attacker**: [Telepath Form: Lose >5% Health from single source] -> [Activates Diamond Form for 3 seconds]
-* **Attacker**: [Special Attack activation] -> [Opponent’s controls are reversed until just after end (Not vs #Psychic Shielding)]
+* **Always Active**: Reverse opponent's controls during Special Attacks (except against #Psychic Shielding).
+* **Attacker**: Telepath active + would lose >5% Base Health from single source -> activate Diamond Form for 3s to reduce damage. (Against Tech: triggers based on Max Health). Does not activate on Well-Timed Block.
+* **Defender**: Same as Attacker.
+
+## Synergies
+
+### Memories of Genosha
+
+* **With**: Sentinel
+* **Emma Frost**: +15% Attack Rating in Diamond Form.
+* **Sentinel**: +4 Physical Resistance for each Analysis Charge.
+
+### Impenetrable Hide
+
+* **With**: Colossus
+* **Emma Frost**: Switch to Diamond Form when in same bar of Power as Opponent.
+* **Colossus**: +15% increased Power Gain for each Armor Up.
+
+### It’s Complicated
+
+* **With**: Cyclops (New Xavier School / Blue Team)
+* **Emma Frost**: Can strike with Critical Hits while opponent is Blocking.
+* **Cyclops**: +10% increased Power Gain.
+
+### Phoenix Force
+
+* **With**: Phoenix
+* **Emma Frost**: gain 2 Prowess Buffs instead of 1.
+* **Phoenix**: Entering Overload does not consume Fury.
 
 ---

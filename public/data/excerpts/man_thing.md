@@ -3,47 +3,57 @@
 
 ## Always Active / Passive
 
-* **Made of Mush**: Always Active -> Immune to Armor Break, Shatter, and Bleed
-* **Made of Mush**: Always Active -> Critical Hits do not deal Bonus Damage
-* **Empathic Agitation**: Struck (+5), Medium Attack vs Buffed Opponent (+5). Max: 100
-* **Fury**: based on Agitation -> gain up to 882.4 Attack
-* **Nullify Chance**: Contact -> up to 15% chance based on Agitation to Nullify a Buff
+* **Made of Mush**: Immune to Armor Break / Shatter / Bleed. Critical Hits deal NO Bonus Damage
+* **Empathic Agitation**: Struck / Hit Buffed Opponent with M / Nullify Buff -> +5 Agitation (Max 100). Max Agitation -> +4604 Attack. Falls off over time
+* **Agitation Delay**: Opponent #Villain / has Buff -> Agitation waits 5s before falling off
+* **Acidic Secretions**: On Defense, Contact -> 12.5% to 25% chance (based on Agitation) to Nullify Buff
 
 ## Debuffs Inflicted
 
-* **Toxic Pustule**: Nullify Buff / Specials -> place Toxic Pustule (15s)
-* **Poison**: Bursting Pustule -> 1020.28 damage (15s). Reduces Regeneration by 30%
-* **Armor Break**: Bursting Pustule -> reduces Armor by 222.22 (15s)
+* **Poison**: Toxic Pustule Nullified -> Poison Debuff (4258.7 Damage / 15s) + -30% Regen
+* **Armor Break**: Toxic Pustule Nullified -> Armor Break (-250 Armor / 15s)
+* **Heavy Bonus**: Bursting Pustule with H -> Poison/Armor Break +50% potency
 
 ## Buffs Gained
 
-* **Unstoppable**: Heavy charging -> 1s (CD: 5s)
-* **Fury (Sig)**: SP @50%+ Health -> +275.75 Attack (10s)
-* **Regeneration (Sig)**: SP @below 50% Health -> 790.6 Health (10s)
+* **Toxic Pustules**: Buff Nullified (except Pustule) -> 100% chance to become Toxic Pustule (15s)
+* **Unstoppable**: Charging H -> 100% Unstoppable (1s). CD: 5s
+* **Fury**: SP3 -> +3683.2 Attack (based on Agitation) for 30s
 
 ## Basic Attacks
 
-* **Heavy (H)**: 100% chance to Nullify each Toxic Pustule. Debuffs from bursting Pustules with Heavy have 50% increased potency
+* **Light (L)**: No special effect
+* **Medium (M)**: Hit Buffed Opponent -> +5 Agitation
+* **Heavy (H)**: 100% Nullify each Toxic Pustule. Charging -> 1s Unstoppable
 
 ## Special Attacks
 
-* **SP Effect**: 100% chance to place Toxic Pustule (15s)
+### Special Attack Shared Property
+
+* Activation -> 100% Toxic Pustule (15s)
 
 ### SP1: Armed and Dangerous
 
-* 100% Chance on Contact to place Toxic Pustule (15s).
+* Contact -> 100% Toxic Pustule (15s) per hit (2 hits total)
 
 ### SP2: Toxic Burst
 
-* 100% Chance to Nullify up to 2 Buff(s) per Hit.
+* Each hit (3 hits) -> 100% Nullify up to 2 Buffs. Nullifies Toxic Pustules
 
 ### SP3: Evil’s Bane
 
-* Fury Buff based on Agitation (30s). Poison Debuff up to 1626.93 damage based on Agitation (20s). Place 2 Toxic Pustules.
+* 100% Fury (30s) based on Agitation. 100% Poison (up to 6790.9 Damage / 20s) based on Agitation. 100% place 2 Toxic Pustules (15s)
 
 ## Signature Ability: Strength of the Swamp
 
-* **Attacker**: SP @50%+ Health -> 100% chance to trigger Fury (+275.75 Attack, 10s).
-* **Attacker**: SP @below 50% Health -> 100% chance to trigger Regeneration (790.6 Health, 10s).
+* **Always Active**: Special Attacks -> 100% Regeneration Passive (10%-12% Missing Health / 10s)
+
+## Synergies
+
+### Bane of Evil (Unique)
+
+* **With**: Ghost Rider
+* **Man-Thing**: Agitation starts at / never falls below 50 vs #Villain
+* **Ghost Rider**: Each Judgement active -> other Judgement Ability Accuracy +25%
 
 ---

@@ -3,40 +3,30 @@
 
 ## Always Active / Passive
 
-* **Power Control Defense**: Reduce Power Drain potency by 80% / Power Lock duration by 50%.
-* **Power Penalty**: Gaining/receiving Hits -> 15% less Power.
-* **Smoke and Mirrors (Signature)**: Gaining non-Damaging Debuff -> 80.08% chance to Purify one of each (CD: 9.50s).
-
-## Power of Smokeworld (Buff)
-
-* **Generation**: Starts fight with 1 / Gains 1 every 10s (Max: 5).
-* **Effect**: First grants 4% Bar of Power every 1s. Subsequent are 33.33% less effective.
-* **Anti-Control**: Gain 1 whenever Power is Drained / Power Lock received.
+* **Smokeworld**: -80% Power Drain/Steal/Burn potency. -75% Power/Special Lock duration. Gains 15% less Power from hits
+* **Power Gain (Buff)**: Starts fight with 1. Gain 1 every 10s (Max 5). First one -> 4% Bar/1s. Others 33.33% less effective. Gain 1 when Power is Drained/Stolen/Burned/Locked
+* **Frozen Air**: Has Power Gain + near Opponent -> Armor Break Debuff every 2s (-250 Armor / 10s Attacker / 5s Defender). Max: 10. Paused while near Opponent
 
 ## Debuffs Inflicted
 
-* **Armor Break**: Near opponent + Power Gain Buff -> Apply every 2.30s (-250 Armor, 5s, Max 10).
-* **Coldsnap**: Near opponent + Armor Break/Shattered -> 431.97 Energy damage every 0.5s.
-* **Anti-Evade**: Opponents under Coldsnap cannot Evade.
-* **Armor Shattered**: SP2 converts Armor Breaks -> 5s per Break duration.
-* **Effect**: Reduces Armor Rating by 397.06. Shuts down Robot systems (-100% Ability Accuracy / Power Gain).
-
-
+* **Armor Break**: Proximity -> -250 Armor (Max 10)
+* **Coldsnap**: Near Opponent + Armor Break/Shattered active -> 527 Energy damage every 0.50s
+* **Armor Shattered**: SP2 -> 5s duration per Armor Break removed. Reduces Robot Combat Power/Ability Power/Ability Accuracy by -100%
 
 ## Special Attacks
 
-* **Hits**: Pause all Armor Break Debuffs until end of Special.
-
 ### SP1: Spiral of Smoke
 
-* Each hit refreshes all Armor Break Debuffs. vs Armor Shattered -> 7068.6 bonus Energy damage.
+* Each hit refreshes Armor Breaks. Pauses SP2/SP3 effects. If Armor Shattered -> 11019.3 bonus Energy damage
 
 ### SP2: Blizzard Blast
 
-* Replaces Armor Breaks with Armor Shattered. vs existing Shattered -> 7068.6 bonus Energy damage.
+* Replace all Armor Breaks with Armor Break and Armor Shattered (5s per). Armor Break reduces Armor by 397.06 each. If already Shattered -> 8623.8 bonus Energy damage
 
 ### SP3: Talk to the Hand
 
-* Increases ability area to cover entire field (20s). vs Armor Shattered -> Gain +7068.6 Fury (20s).
+* Proximity area covers entire field (25s). If Armor Shattered -> Fury Buff (+8623.8 Attack / 25s)
 
----
+## Signature Ability: Smoke and Mirrors
+
+* **Always Active**: Gain non-Damaging Debuff -> 100.25% chance to Purify one of each. CD: 9.50s

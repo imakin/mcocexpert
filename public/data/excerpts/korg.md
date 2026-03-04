@@ -3,59 +3,72 @@
 
 ## Always Active / Passive
 
-* **Rock Anatomy**: Immunity to Bleed and Shock / additional Critical Resistance / -20% Energy Resistance.
-* **Crowd Excitement**: Max 4 (from blocks) / 100 (from synergy).
-* Well Timed Block -> +1.
-* Opponent Evade/Dexterity Korg's Basic Attacks -> +2 (20s).
-* @4+ -> Korg becomes Unstoppable and Unblockable (2.5s).
+* **Rock Anatomy**: Always Active -> Immune to Bleed, Shock. + Critical Resistance. -20% Energy Resistance.
+* **Rock Shield**: Start fight with 9 charges. 1 removed when struck / interrupted Dash by L / SP3 removes all. Reform in 11-15s with 1 less charge. While active -> hits cannot deal >40% Base Attack (SP3 cannot deal >120% Attack).
 
+## Crowd Excitement
 
-
-## Rock Shield (Passive)
-
-* **Charges**: Start with 9. Removed when struck. +1 removed if Dash Attack interrupted by L.
-* **SP3**: Struck by SP3 -> all charges removed / Rock Shield takes 3x longer to reform.
-* **Damage Cap**: While active -> attacks cannot deal >40% of opponent's Attack (SP3 >120%).
-* **Reform**: Takes 7-10s. Reforms with 1 less charge each time.
+* **Mechanic**: Blocking -> +1 (20s). Well-Timed Block -> +2 (20s, Max: 6). Opponent Evade/Dexterity Korg's Basic -> +3 (20s, Max: 12). SP3 -> +9 (20s).
+* **State (Unstoppable/Unblockable)**: duration: 2s. Trigger @6+ charges.
 
 ## Debuffs Inflicted
 
-* **Armor Break**: H consumes all Crowd Excitement -> -840.66 Armor per charge (8s).
-* **Bleed**: SP2 -> 3938 Direct Damage (8s).
+* **Armor Break**: Heavy Attack -> consumes all charges -> -840.66 Armor Rating per charge (8s).
+* **Bleed (Debuff)**: SP2 hits -> 4368 Bleed (30s, paused during Opponent's Specials, Max: 9).
+* **Bleed (Instant)**: SP1 projectile hits -> deal 1638 Bleed per Bleed Debuff on Opponent.
+
+## Buffs/Passives Gained
+
+* **Bleed Vulnerability (Passive)**: SP2 (if Unblockable) -> non-stacking 50% Bleed Vulnerability (30s, paused during Opponent's Specials).
+* **Fury**: Synergy -> Medium end combo vs wall -> +20% Fury (8s).
 
 ## Basic Attacks
 
 * **Light (L)**: No special effect.
 * **Medium (M)**: No special effect.
-* **Heavy (H)**: Consumes all Crowd Excitement to inflict Armor Break.
+* **Heavy (H)**: Miek expels fluids -> consume all Crowd Excitement -> inflict Armor Break (-840.66/charge, 8s).
 
 ## Special Attacks
 
-### SP1: Hey, take it easy man!
+### SP1
 
-* Opponents cannot Evade.
-* Unblockable if Crowd Excitement > 1.
+* If Crowd Excitement >1 -> Unblockable and cannot be Evaded. 1st hit refreshes Bleed Debuffs. If 9+ Bleeds -> refreshes Bleed Vulnerability. Projectile hits inflict Instant Bleed (1638/debuff).
 
-### SP2: Rocknado
+### SP2
 
-* +4296 Attack Rating (2.5s) if Unblockable.
-* Inflicts Bleed (3938 Direct Damage / 8s).
+* On activation, if Korg is Unblockable -> refresh Bleed Debuffs + inflict 50% Bleed Vulnerability Passive (30s). Each hit inflicts 4368 Bleed Debuff (30s, Max: 9).
 
-### SP3: Friendly Fire
+### SP3
 
-* Crowd Excitement +9 (20s).
+* Crowd Excitement +9 (20s). Removes all Rock Shield charges from Opponent (if Korg is Defender).
 
 ## Signature Ability: Rock Hard Thorns
 
-* **Always Active**: While Rock Shield active + struck by M/H/SP making contact -> 5012.62 Physical Damage to opponent (scales with Base Attack).
-* **Always Active**: Does not activate if opponent hit deals Energy Damage. Mutant Champions take 25% less damage.
-* **Always Active**: While Rock Shield active -> 69.99% chance to shrug off Debuffs + gain 1 Rock Shield charge per Debuff.
+* **Always Active**: While Rock Shield active and struck by M/H/SP contact hit -> 6115.96 Physical Damage to opponent (scales with Base Attack). Not active if hit deals Energy Damage. Mutants take 25% less damage.
+* **Attacker/Defender**: While Rock Shield active -> 69.99% chance to Purify Debuffs + gain 1 Rock Shield charge per Purified Debuff.
 
 ## Synergies
 
-### Pit Fighters (Unique)
+### Pit Fighters
 
 * **With**: Thor (Ragnarok)
-* **Both**: M end combo while opponent pinned against wall -> +15% Attack Rating / +20% Fury (8s).
+* **Team**: +15% Attack Rating. M end combo vs wall -> +20% Fury (8s).
+
+### Grandmaster’s Champions
+
+* **With**: Hulk (Ragnarok)
+* **Hulk**: Crowd Excitement locked at 100 for additional 3s.
+* **Korg**: Spend 13+ charges via Heavy -> Armor Break lasts 20s (Max: 1).
+
+### Elemental Hide
+
+* **With**: Iceman
+* **Iceman**: While Ice Armor reforming -> +15% Attack Rating.
+* **Korg**: If Awakened -> +15% chance to shrug off Debuff while Rock Shield active.
+
+### Enemies / Friends
+
+* **Hela**: +155 Critical Rating.
+* **Heimdall / Loki**: +130 Armor Rating.
 
 ---
